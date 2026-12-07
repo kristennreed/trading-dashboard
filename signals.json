@@ -1,19 +1,19 @@
 [
   {
-    "symbol": "CPRT",
+    "symbol": "TSLA",
     "action": "SELL",
     "confidence": "Medium",
-    "price": 30.23,
-    "target": 32.65,
-    "stop_loss": 28.72,
-    "change_pct": -5.38,
-    "volume_spike": 2.05,
-    "rsi": 37.8,
+    "price": 368.02,
+    "target": 397.46,
+    "stop_loss": 349.62,
+    "change_pct": -10.38,
+    "volume_spike": 1.28,
+    "rsi": 41.2,
     "macd": "bearish",
-    "bb_position": "below_lower",
-    "sector": "Industrials",
-    "reasoning": "RSI: 37.8 | MACD: bearish | BB: below_lower | Volume spike 2.05x with -5.38% price move.",
+    "bb_position": "middle",
+    "sector": "Consumer Cyclical",
+    "reasoning": "RSI: 41.2 | MACD: bearish | BB: middle | Volume spike 1.28x with -10.38% price move.",
     "status": "pending",
-    "scanned_at": "2026-12-01T14:30:54.076274"
+    "scanned_at": "2026-12-07T08:31:57.121073"
   }
 ]
