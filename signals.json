@@ -3,17 +3,17 @@
     "symbol": "TSLA",
     "action": "SELL",
     "confidence": "Medium",
-    "price": 368.02,
-    "target": 397.46,
-    "stop_loss": 349.62,
-    "change_pct": -10.38,
-    "volume_spike": 1.28,
-    "rsi": 41.2,
+    "price": 365.81,
+    "target": 395.07,
+    "stop_loss": 347.52,
+    "change_pct": -10.92,
+    "volume_spike": 1.51,
+    "rsi": 40.6,
     "macd": "bearish",
     "bb_position": "middle",
     "sector": "Consumer Cyclical",
-    "reasoning": "RSI: 41.2 | MACD: bearish | BB: middle | Volume spike 1.28x with -10.38% price move.",
+    "reasoning": "RSI: 40.6 | MACD: bearish | BB: middle | Volume spike 1.51x with -10.92% price move.",
     "status": "pending",
-    "scanned_at": "2026-12-07T08:31:57.121073"
+    "scanned_at": "2026-12-07T10:00:49.955969"
   }
 ]
