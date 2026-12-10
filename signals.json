@@ -1,36 +1,19 @@
 [
   {
-    "symbol": "RIVN",
-    "action": "SELL",
-    "confidence": "Medium",
-    "price": 10.81,
-    "target": 11.67,
-    "stop_loss": 10.27,
-    "change_pct": -8.7,
-    "volume_spike": 2.15,
-    "rsi": 30.0,
-    "macd": "bearish",
-    "bb_position": "middle",
-    "sector": "Consumer Cyclical",
-    "reasoning": "RSI: 30.0 | MACD: bearish | BB: middle | Volume spike 2.15x with -8.70% price move.",
-    "status": "pending",
-    "scanned_at": "2026-12-09T14:30:56.311847"
-  },
-  {
     "symbol": "ADBE",
     "action": "SELL",
     "confidence": "Medium",
-    "price": 208.1,
-    "target": 224.75,
-    "stop_loss": 197.7,
-    "change_pct": -5.66,
-    "volume_spike": 3.09,
-    "rsi": 30.9,
+    "price": 202.1,
+    "target": 218.27,
+    "stop_loss": 191.99,
+    "change_pct": -2.88,
+    "volume_spike": 1.65,
+    "rsi": 27.2,
     "macd": "bearish",
-    "bb_position": "middle",
+    "bb_position": "below_lower",
     "sector": "Technology",
-    "reasoning": "RSI: 30.9 | MACD: bearish | BB: middle | Volume spike 3.09x with -5.66% price move.",
+    "reasoning": "RSI: 27.2 | MACD: bearish | BB: below_lower | Volume spike 1.65x with -2.88% price move.",
     "status": "pending",
-    "scanned_at": "2026-12-09T14:30:56.312163"
+    "scanned_at": "2026-12-10T08:31:48.521023"
   }
 ]
