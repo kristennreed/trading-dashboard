@@ -3,17 +3,17 @@
     "symbol": "ADBE",
     "action": "SELL",
     "confidence": "Medium",
-    "price": 202.1,
-    "target": 218.27,
-    "stop_loss": 191.99,
-    "change_pct": -2.88,
-    "volume_spike": 1.65,
-    "rsi": 27.2,
+    "price": 200.32,
+    "target": 216.35,
+    "stop_loss": 190.3,
+    "change_pct": -3.74,
+    "volume_spike": 2.04,
+    "rsi": 26.4,
     "macd": "bearish",
     "bb_position": "below_lower",
     "sector": "Technology",
-    "reasoning": "RSI: 27.2 | MACD: bearish | BB: below_lower | Volume spike 1.65x with -2.88% price move.",
+    "reasoning": "RSI: 26.4 | MACD: bearish | BB: below_lower | Volume spike 2.04x with -3.74% price move.",
     "status": "pending",
-    "scanned_at": "2026-12-10T08:31:48.521023"
+    "scanned_at": "2026-12-10T10:00:45.903582"
   }
 ]
