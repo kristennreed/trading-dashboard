@@ -1,19 +1,19 @@
 [
   {
-    "symbol": "PAYX",
+    "symbol": "CDNS",
     "action": "SELL",
     "confidence": "Medium",
-    "price": 107.46,
-    "target": 116.06,
-    "stop_loss": 102.09,
-    "change_pct": -2.14,
-    "volume_spike": 1.98,
-    "rsi": 35.4,
+    "price": 277.71,
+    "target": 299.93,
+    "stop_loss": 263.82,
+    "change_pct": -13.86,
+    "volume_spike": 1.64,
+    "rsi": 36.8,
     "macd": "bearish",
-    "bb_position": "middle",
+    "bb_position": "below_lower",
     "sector": "Technology",
-    "reasoning": "RSI: 35.4 | MACD: bearish | BB: middle | Volume spike 1.98x with -2.14% price move.",
+    "reasoning": "RSI: 36.8 | MACD: bearish | BB: below_lower | Volume spike 1.64x with -13.86% price move.",
     "status": "pending",
-    "scanned_at": "2026-12-21T14:30:40.649058"
+    "scanned_at": "2026-12-22T14:30:44.237136"
   }
 ]
